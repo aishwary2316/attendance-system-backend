@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+motor
+python-dotenv
+python-multipart
+python-jose[cryptography]
+google-auth
+pandas
+openpyxl
+pymongo
+numpy
+pillow
+requests

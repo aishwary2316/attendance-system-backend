@@ -1,0 +1,7 @@
+app/dataset/
+myenv/
+scripts/faculty.xlsx
+scripts/students.xlsx
+.env
+*.log
+*.zip
